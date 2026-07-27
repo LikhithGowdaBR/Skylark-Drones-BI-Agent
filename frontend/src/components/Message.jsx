@@ -8,4 +8,3 @@ function Message({ text, role = 'assistant' }) {
   );
 }
 
-export default Message;

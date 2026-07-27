@@ -19,4 +19,3 @@ function ChatBox({ question, answer, onQuestionChange, onAsk }) {
   );
 }
 
-export default ChatBox;
