@@ -1,0 +1,1 @@
+const likiht = "iam god";
